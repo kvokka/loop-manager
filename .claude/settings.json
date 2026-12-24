@@ -1,11 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "env": {
-    "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH": "3",
-    "PONYTAIL_SUBAGENT_MATCHER": "^(coder|subcoder|helper|expert)$"
+    "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH": "3"
   },
   "enabledPlugins": {
-    "rust-analyzer-lsp@claude-plugins-official": true,
-    "ponytail@ponytail": true
+    "rust-analyzer-lsp@claude-plugins-official": true
   }
 }

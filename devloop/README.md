@@ -250,8 +250,8 @@ and the upstream before recovery.
 ## The sessions
 
 The coder and reviewer launch Claude in the repository checkout. Claude reads the [project settings](../.claude/settings.json)
-there for both sessions. That file sets the subagent depth, enables the Rust Analyzer LSP and Ponytail plugins,
-and selects the roles that Ponytail matches. The coder's native subagents share its session settings.
+there for both sessions. That file sets the subagent depth and enables the Rust Analyzer LSP plugin.
+The coder's native subagents share its session settings.
 
 `[settings]` in `loop-manager.toml` supplies the three toolchain variables above and sets the Claude prompt cache
 to 5 minutes for each session and its subagents. Every round starts a new session, and the long test run happens
